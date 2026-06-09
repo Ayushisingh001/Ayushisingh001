@@ -24,6 +24,6 @@
 ![](https://github-contributor-stats.vercel.app/api?username=Ayushisingh001&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
-[![](https://komarev.com/ghpvc/?username=Ayushisingh001&icon=2&color=2)](https://visitcount.itsvg.in)
+[![](https://komarev.com/ghpvc/?username=Ayushisingh001&icon=2&color=0e75b6)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
